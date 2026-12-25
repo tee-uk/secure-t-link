@@ -1,0 +1,21 @@
+name: Secure-T Link
+version: "1.0.0"
+slug: secure_t_link
+description: Shows your ieGeek camera in Secure-T Cam
+arch:
+  - aarch64
+  - amd64
+startup: application
+boot: auto
+init: true
+# Shares the Pi's network: needed to find the camera's video and to connect straight to your phone at home.
+host_network: true
+homeassistant_api: true
+ingress: true
+ingress_port: 8479
+panel_icon: mdi:cctv
+panel_title: Secure-T Link
+tmpfs: true
+backup_exclude:
+  - "clips"
+  - "clips/**"
